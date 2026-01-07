@@ -1,0 +1,10 @@
+section div {
+    margin-top: 100px;
+    align-items: center;
+    text-align: center;
+}
+section {
+    padding: 40px;
+    background-color: #f9f9f9;
+    height: 100vh;
+}

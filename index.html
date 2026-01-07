@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>app de quiz</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<section>
+    <header>
+        <div>
+            <img src="./imgs/quiz.png" alt="logo du quiz" style="width: 4.5rem; border-radius: 35px;">
+        </div>
+        <nav class="navbar">
+            <ul class="ul">
+                <li><a href="index.html">Acceuil</a></li>
+                <li><a href="./pages/quiz.html">Quiz</a></li>
+                <li><a href="./pages/about.html">À propos</a></li>
+                <li><a href="./pages/login.html">Connexion</a></li>
+            </ul>
+        </nav>
+    </header>
+</section>
+
+<section class="first">
+
+    <div class="div">
+    <h1>Bienvenue sur notre application de quiz !</h1>
+    <p>Testez vos connaissances et amusez-vous avec nos quiz interactifs.</p>
+    <button class="btn">Démarer le quiz ! </button>
+    </div>
+
+</section>
+    <div class="score"">
+        <h2 id="scor">0</h2>
+    </div>
+
+
+<section class="second">
+
+    <div class="exer">
+        <h2>conjugue le verbe aller au present avec 1er personne du singulier.</h2>
+        <button id="btn">vas</button>
+        <button id="btn2" aria-required="true">vais</button>
+        <button id="btn3" >va</button>
+        <button id="back">retourner</button>
+        <button id="continu">continuer</button>
+    </div>
+
+</section>
+
+<section class="third">
+
+    <div class="exerc">
+        <h2>conjugue le verbe etre au present avec 1er personne du singulier.</h2>
+        <button id="btn19">vas</button>
+        <button id="btn21" aria-required="true">est</button>
+        <button id="btn10" >etre</button>
+        <button id="back">retourner</button>
+        <button id="continu">continuer</button>
+    </div>
+    <div class="score"">
+        <h2 id="scor">0</h2>
+    </div>
+
+
+</section>
+
+<section class="question">
+    <div>
+       <h2>Trouve l'intrus:</h2> 
+       <button id="a">aller</button>
+       <button id="b">arriver</button>
+       <button id="c">manger</button>
+       <button id="back">retourner</button>
+       <button id="continu">continuer</button>
+    </div>
+    <div id="score">
+        <h2 id="scor"></h2>
+    </div>
+</section>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
